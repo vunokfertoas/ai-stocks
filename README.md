@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vunokfertoas.github.io/artex/"><img src="docs/assets/banner.svg" alt="ARTEX" width="100%"></a>
+  <a href="https://vunokfertoas.github.io/artex/"><img src="https://github.com/vunokfertoas/artex/raw/main/docs/assets/banner.svg" alt="ARTEX" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://vunokfertoas.github.io/artex/"><b>⬆ Essential Tutorial Docs</b></a></p>
